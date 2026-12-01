@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#050507">
+<title>Obirix — ИИ-воронки продаж для малого бизнеса, экспертов и консалтинга</title>
+<meta name="description" content="Находим, где теряются клиенты, и пересобираем воронку с ИИ. Старт — бесплатный аудит.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii0wLjk4IC0wLjk4IDEuOTYgMS45NiIgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiPjxwYXRoIGQ9Ik0tMC45NjU5LDAuMjU4OEwtMC43MDcxLDAuNzA3MUwtMC4yNTg4LDAuOTY1OUwwLjI1ODgsMC45NjU5TDAuNzA3MSwwLjcwNzFMMC45NjU5LDAuMjU4OEwwLjk2NTksLTAuMjU4OEwwLjcwNzEsLTAuNzA3MUwwLjI1ODgsLTAuOTY1OUwtMC4yNTg4LC0wLjk2NTlMLTAuNzA3MSwtMC43MDcxTC0wLjk2NTksLTAuMjU4OFoiIGZpbGw9IiMwMDAiLz48cGF0aCBkPSJNLTAuMjQwMTAsLTAuMjU4NDhMMC4yNTg0OCwwLjI0MDEwTDAuMzU1NzQsLTAuMzU1NzRaIiBmaWxsPSIjRjMzNzVFIi8+PHBhdGggZD0iTS0wLjI1ODQ4LC0wLjI0MDEwTC0wLjM1NTc0LDAuMzU1NzRMMC4yNDAxMCwwLjI1ODQ4WiIgZmlsbD0iI0REMUQ0QyIvPjxwYXRoIGQ9Ik0wLjc0NzgwLC0wLjAwMjkyTDAuMzgwMzksLTAuMzQ1NDBMMC4yODQyOCwwLjI0MzQ0WiIgZmlsbD0iI0ZCNDA2NCIvPjxwYXRoIGQ9Ik0wLjM5MDE5LC0wLjM3MTgxTDAuNzQwNzQsLTAuMDQ1MDVMMC41NjcyNCwtMC41NDg4NVoiIGZpbGw9IiNGRjUzNzMiLz48cGF0aCBkPSJNMC4zNzE4MSwtMC4zOTAxOUwwLjU0ODg1LC0wLjU2NzI0TDAuMDQ1MDUsLTAuNzQwNzRaIiBmaWxsPSIjRkY1Njc1Ii8+PHBhdGggZD0iTTAuOTY1OTMsMC4yMzcyOEwwLjk2NTkzLC0wLjIzNzI4TDAuNzg2MzAsLTAuMDAwMDBaIiBmaWxsPSIjRkQyQzU0Ii8+PHBhdGggZD0iTTAuNzc0MzUsLTAuMDI3MjlMMC45NDc5MSwtMC4yNTY1NkwwLjU5OTYyLC0wLjUzNDY3WiIgZmlsbD0iI0ZGNDU2OCIvPjxwYXRoIGQ9Ik0wLjk0ODExLC0wLjI4OTY4TDAuNzEzODQsLTAuNjk1NDVMMC41OTIyMywtMC41NzM4NFoiIGZpbGw9IiNGRjQ5NkIiLz48cGF0aCBkPSJNMC42OTU0NSwtMC43MTM4NEwwLjI4OTY4LC0wLjk0ODExTDAuNTczODQsLTAuNTkyMjNaIiBmaWxsPSIjRkY0QjZDIi8+PHBhdGggZD0iTTAuMDI3MjksLTAuNzc0MzVMMC41MzQ2NywtMC41OTk2MkwwLjI1NjU2LC0wLjk0NzkxWiIgZmlsbD0iI0ZGNDc2QSIvPjxwYXRoIGQ9Ik0wLjAwMjkyLC0wLjc0NzgwTC0wLjI0MzQ0LC0wLjI4NDI4TDAuMzQ1NDAsLTAuMzgwMzlaIiBmaWxsPSIjRkM0MzY3Ii8+PHBhdGggZD0iTS0wLjI3MDQ2LC0wLjI4ODg0TC0wLjAyNjk3LC0wLjc0Njk2TC0wLjU0ODg1LC0wLjU2NzI0WiIgZmlsbD0iI0YwMjc1MiIvPjxwYXRoIGQ9Ik0tMC4yODg4NCwtMC4yNzA0NkwtMC41NjcyNCwtMC41NDg4NUwtMC43NDY5NiwtMC4wMjY5N1oiIGZpbGw9IiNDQTE4NDUiLz48cGF0aCBkPSJNMC4yMzcyOCwtMC45NjU5M0wtMC4yMzcyOCwtMC45NjU5M0wwLjAwMDAwLC0wLjc4NjMwWiIgZmlsbD0iI0ZGMkU1NiIvPjxwYXRoIGQ9Ik0tMC4wMjcyOSwtMC43NzQzNUwtMC4yNTY1NiwtMC45NDc5MUwtMC41MzQ2NywtMC41OTk2MloiIGZpbGw9IiNFRjI0NTAiLz48cGF0aCBkPSJNLTAuMjg5NjgsLTAuOTQ4MTFMLTAuNjk1NDUsLTAuNzEzODRMLTAuNTczODQsLTAuNTkyMjNaIiBmaWxsPSIjRTUxRjREIi8+PHBhdGggZD0iTS0wLjcxMzg0LC0wLjY5NTQ1TC0wLjk0ODExLC0wLjI4OTY4TC0wLjU5MjIzLC0wLjU3Mzg0WiIgZmlsbD0iI0IzMTMzRSIvPjxwYXRoIGQ9Ik0tMC43NzQzNSwtMC4wMjcyOUwtMC41OTk2MiwtMC41MzQ2N0wtMC45NDc5MSwtMC4yNTY1NloiIGZpbGw9IiNBQTExM0IiLz48cGF0aCBkPSJNLTAuNzQ3ODAsMC4wMDI5MkwtMC4zODAzOSwwLjM0NTQwTC0wLjI4NDI4LC0wLjI0MzQ0WiIgZmlsbD0iI0JGMTU0MSIvPjxwYXRoIGQ9Ik0tMC4zOTAxOSwwLjM3MTgxTC0wLjc0MDc0LDAuMDQ1MDVMLTAuNTY3MjQsMC41NDg4NVoiIGZpbGw9IiM5OTBFMzUiLz48cGF0aCBkPSJNLTAuMzcxODEsMC4zOTAxOUwtMC41NDg4NSwwLjU2NzI0TC0wLjA0NTA1LDAuNzQwNzRaIiBmaWxsPSIjOTgwRTM1Ii8+PHBhdGggZD0iTS0wLjk2NTkzLC0wLjIzNzI4TC0wLjk2NTkzLDAuMjM3MjhMLTAuNzg2MzAsLTAuMDAwMDBaIiBmaWxsPSIjOEEwQzJGIi8+PHBhdGggZD0iTS0wLjc3NDM1LDAuMDI3MjlMLTAuOTQ3OTEsMC4yNTY1NkwtMC41OTk2MiwwLjUzNDY3WiIgZmlsbD0iIzdGMEEyQSIvPjxwYXRoIGQ9Ik0tMC45NDgxMSwwLjI4OTY4TC0wLjcxMzg0LDAuNjk1NDVMLTAuNTkyMjMsMC41NzM4NFoiIGZpbGw9IiM3NDA5MjYiLz48cGF0aCBkPSJNLTAuNjk1NDUsMC43MTM4NEwtMC4yODk2OCwwLjk0ODExTC0wLjU3Mzg0LDAuNTkyMjNaIiBmaWxsPSIjNzMwOTI1Ii8+PHBhdGggZD0iTS0wLjAyNzI5LDAuNzc0MzVMLTAuNTM0NjcsMC41OTk2MkwtMC4yNTY1NiwwLjk0NzkxWiIgZmlsbD0iIzdEMEEyOSIvPjxwYXRoIGQ9Ik0tMC4wMDI5MiwwLjc0NzgwTDAuMjQzNDQsMC4yODQyOEwtMC4zNDU0MCwwLjM4MDM5WiIgZmlsbD0iI0JEMTU0MSIvPjxwYXRoIGQ9Ik0wLjI3MDQ2LDAuMjg4ODRMMC4wMjY5NywwLjc0Njk2TDAuNTQ4ODUsMC41NjcyNFoiIGZpbGw9IiNDNzE3NDQiLz48cGF0aCBkPSJNMC4yODg4NCwwLjI3MDQ2TDAuNTY3MjQsMC41NDg4NUwwLjc0Njk2LDAuMDI2OTdaIiBmaWxsPSIjRUUyNTUxIi8+PHBhdGggZD0iTS0wLjIzNzI4LDAuOTY1OTNMMC4yMzcyOCwwLjk2NTkzTC0wLjAwMDAwLDAuNzg2MzBaIiBmaWxsPSIjODcwQjJEIi8+PHBhdGggZD0iTTAuMDI3MjksMC43NzQzNUwwLjI1NjU2LDAuOTQ3OTFMMC41MzQ2NywwLjU5OTYyWiIgZmlsbD0iI0E1MTAzOSIvPjxwYXRoIGQ9Ik0wLjI4OTY4LDAuOTQ4MTFMMC42OTU0NSwwLjcxMzg0TDAuNTczODQsMC41OTIyM1oiIGZpbGw9IiNBRDEyM0MiLz48cGF0aCBkPSJNMC43MTM4NCwwLjY5NTQ1TDAuOTQ4MTEsMC4yODk2OEwwLjU5MjIzLDAuNTczODRaIiBmaWxsPSIjRTIxRDRDIi8+PHBhdGggZD0iTTAuNzc0MzUsMC4wMjcyOUwwLjU5OTYyLDAuNTM0NjdMMC45NDc5MSwwLjI1NjU2WiIgZmlsbD0iI0VDMjM0RiIvPjwvc3ZnPgo=">
+<style>html{scroll-behavior:smooth}body{margin:0;background:#050507}
+*{box-sizing:border-box}
+a{color:#E8E8EE}a:hover{color:#E91E55}
+details summary{cursor:pointer;list-style:none}
+details summary::-webkit-details-marker{display:none}
+@media (max-width:760px){.nav-desk{display:none!important}.ticker p{font-size:14px!important;white-space:normal!important;padding:16px 20px!important}.ticker .dot{padding:0 8px!important}.audit-cta{border-left:0!important;border-top:1px solid #1F1F2A}.mob-only{display:flex!important}.hero-btn{padding:18px 16px!important;letter-spacing:.5px!important}#top>div{padding-top:64px!important;padding-bottom:72px!important}[style*="padding: 112px 24px"]{padding-top:72px!important}[style*="padding: 112px 24px;"]{padding-bottom:72px!important}[style*="margin-top: 112px"]{margin-top:72px!important}[style*="padding: 36px 30px"]{padding:28px 22px!important}footer ul{gap:0!important}footer li{min-height:40px;display:flex;align-items:center}footer li a{display:block;padding:10px 0}}
+.tap{display:inline-block;padding:12px 0}
+.hero-bg{background:radial-gradient(ellipse 60% 70% at 85% 40%, rgba(233,30,85,0.16), rgba(5,5,7,0) 70%), radial-gradient(1px 1px at 20% 30%, #4A4A55 50%, transparent 51%), radial-gradient(1px 1px at 70% 15%, #4A4A55 50%, transparent 51%), radial-gradient(1px 1px at 45% 80%, #4A4A55 50%, transparent 51%), radial-gradient(1px 1px at 88% 70%, #4A4A55 50%, transparent 51%)}</style>
+</head>
+<body>
+<div style="background: #050507; color: #E8E8EE; font-family: Calibri, 'Helvetica Neue', Arial, sans-serif; font-size: 17px; line-height: 1.55; min-height: 100vh">
+
+<header style="border-bottom: 1px solid #1F1F2A; background: #050507">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none">
+<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii0wLjk4IC0wLjk4IDEuOTYgMS45NiIgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiPjxwYXRoIGQ9Ik0tMC45NjU5LDAuMjU4OEwtMC43MDcxLDAuNzA3MUwtMC4yNTg4LDAuOTY1OUwwLjI1ODgsMC45NjU5TDAuNzA3MSwwLjcwNzFMMC45NjU5LDAuMjU4OEwwLjk2NTksLTAuMjU4OEwwLjcwNzEsLTAuNzA3MUwwLjI1ODgsLTAuOTY1OUwtMC4yNTg4LC0wLjk2NTlMLTAuNzA3MSwtMC43MDcxTC0wLjk2NTksLTAuMjU4OFoiIGZpbGw9IiMwMDAiLz48cGF0aCBkPSJNLTAuMjQwMTAsLTAuMjU4NDhMMC4yNTg0OCwwLjI0MDEwTDAuMzU1NzQsLTAuMzU1NzRaIiBmaWxsPSIjRjMzNzVFIi8+PHBhdGggZD0iTS0wLjI1ODQ4LC0wLjI0MDEwTC0wLjM1NTc0LDAuMzU1NzRMMC4yNDAxMCwwLjI1ODQ4WiIgZmlsbD0iI0REMUQ0QyIvPjxwYXRoIGQ9Ik0wLjc0NzgwLC0wLjAwMjkyTDAuMzgwMzksLTAuMzQ1NDBMMC4yODQyOCwwLjI0MzQ0WiIgZmlsbD0iI0ZCNDA2NCIvPjxwYXRoIGQ9Ik0wLjM5MDE5LC0wLjM3MTgxTDAuNzQwNzQsLTAuMDQ1MDVMMC41NjcyNCwtMC41NDg4NVoiIGZpbGw9IiNGRjUzNzMiLz48cGF0aCBkPSJNMC4zNzE4MSwtMC4zOTAxOUwwLjU0ODg1LC0wLjU2NzI0TDAuMDQ1MDUsLTAuNzQwNzRaIiBmaWxsPSIjRkY1Njc1Ii8+PHBhdGggZD0iTTAuOTY1OTMsMC4yMzcyOEwwLjk2NTkzLC0wLjIzNzI4TDAuNzg2MzAsLTAuMDAwMDBaIiBmaWxsPSIjRkQyQzU0Ii8+PHBhdGggZD0iTTAuNzc0MzUsLTAuMDI3MjlMMC45NDc5MSwtMC4yNTY1NkwwLjU5OTYyLC0wLjUzNDY3WiIgZmlsbD0iI0ZGNDU2OCIvPjxwYXRoIGQ9Ik0wLjk0ODExLC0wLjI4OTY4TDAuNzEzODQsLTAuNjk1NDVMMC41OTIyMywtMC41NzM4NFoiIGZpbGw9IiNGRjQ5NkIiLz48cGF0aCBkPSJNMC42OTU0NSwtMC43MTM4NEwwLjI4OTY4LC0wLjk0ODExTDAuNTczODQsLTAuNTkyMjNaIiBmaWxsPSIjRkY0QjZDIi8+PHBhdGggZD0iTTAuMDI3MjksLTAuNzc0MzVMMC41MzQ2NywtMC41OTk2MkwwLjI1NjU2LC0wLjk0NzkxWiIgZmlsbD0iI0ZGNDc2QSIvPjxwYXRoIGQ9Ik0wLjAwMjkyLC0wLjc0NzgwTC0wLjI0MzQ0LC0wLjI4NDI4TDAuMzQ1NDAsLTAuMzgwMzlaIiBmaWxsPSIjRkM0MzY3Ii8+PHBhdGggZD0iTS0wLjI3MDQ2LC0wLjI4ODg0TC0wLjAyNjk3LC0wLjc0Njk2TC0wLjU0ODg1LC0wLjU2NzI0WiIgZmlsbD0iI0YwMjc1MiIvPjxwYXRoIGQ9Ik0tMC4yODg4NCwtMC4yNzA0NkwtMC41NjcyNCwtMC41NDg4NUwtMC43NDY5NiwtMC4wMjY5N1oiIGZpbGw9IiNDQTE4NDUiLz48cGF0aCBkPSJNMC4yMzcyOCwtMC45NjU5M0wtMC4yMzcyOCwtMC45NjU5M0wwLjAwMDAwLC0wLjc4NjMwWiIgZmlsbD0iI0ZGMkU1NiIvPjxwYXRoIGQ9Ik0tMC4wMjcyOSwtMC43NzQzNUwtMC4yNTY1NiwtMC45NDc5MUwtMC41MzQ2NywtMC41OTk2MloiIGZpbGw9IiNFRjI0NTAiLz48cGF0aCBkPSJNLTAuMjg5NjgsLTAuOTQ4MTFMLTAuNjk1NDUsLTAuNzEzODRMLTAuNTczODQsLTAuNTkyMjNaIiBmaWxsPSIjRTUxRjREIi8+PHBhdGggZD0iTS0wLjcxMzg0LC0wLjY5NTQ1TC0wLjk0ODExLC0wLjI4OTY4TC0wLjU5MjIzLC0wLjU3Mzg0WiIgZmlsbD0iI0IzMTMzRSIvPjxwYXRoIGQ9Ik0tMC43NzQzNSwtMC4wMjcyOUwtMC41OTk2MiwtMC41MzQ2N0wtMC45NDc5MSwtMC4yNTY1NloiIGZpbGw9IiNBQTExM0IiLz48cGF0aCBkPSJNLTAuNzQ3ODAsMC4wMDI5MkwtMC4zODAzOSwwLjM0NTQwTC0wLjI4NDI4LC0wLjI0MzQ0WiIgZmlsbD0iI0JGMTU0MSIvPjxwYXRoIGQ9Ik0tMC4zOTAxOSwwLjM3MTgxTC0wLjc0MDc0LDAuMDQ1MDVMLTAuNTY3MjQsMC41NDg4NVoiIGZpbGw9IiM5OTBFMzUiLz48cGF0aCBkPSJNLTAuMzcxODEsMC4zOTAxOUwtMC41NDg4NSwwLjU2NzI0TC0wLjA0NTA1LDAuNzQwNzRaIiBmaWxsPSIjOTgwRTM1Ii8+PHBhdGggZD0iTS0wLjk2NTkzLC0wLjIzNzI4TC0wLjk2NTkzLDAuMjM3MjhMLTAuNzg2MzAsLTAuMDAwMDBaIiBmaWxsPSIjOEEwQzJGIi8+PHBhdGggZD0iTS0wLjc3NDM1LDAuMDI3MjlMLTAuOTQ3OTEsMC4yNTY1NkwtMC41OTk2MiwwLjUzNDY3WiIgZmlsbD0iIzdGMEEyQSIvPjxwYXRoIGQ9Ik0tMC45NDgxMSwwLjI4OTY4TC0wLjcxMzg0LDAuNjk1NDVMLTAuNTkyMjMsMC41NzM4NFoiIGZpbGw9IiM3NDA5MjYiLz48cGF0aCBkPSJNLTAuNjk1NDUsMC43MTM4NEwtMC4yODk2OCwwLjk0ODExTC0wLjU3Mzg0LDAuNTkyMjNaIiBmaWxsPSIjNzMwOTI1Ii8+PHBhdGggZD0iTS0wLjAyNzI5LDAuNzc0MzVMLTAuNTM0NjcsMC41OTk2MkwtMC4yNTY1NiwwLjk0NzkxWiIgZmlsbD0iIzdEMEEyOSIvPjxwYXRoIGQ9Ik0tMC4wMDI5MiwwLjc0NzgwTDAuMjQzNDQsMC4yODQyOEwtMC4zNDU0MCwwLjM4MDM5WiIgZmlsbD0iI0JEMTU0MSIvPjxwYXRoIGQ9Ik0wLjI3MDQ2LDAuMjg4ODRMMC4wMjY5NywwLjc0Njk2TDAuNTQ4ODUsMC41NjcyNFoiIGZpbGw9IiNDNzE3NDQiLz48cGF0aCBkPSJNMC4yODg4NCwwLjI3MDQ2TDAuNTY3MjQsMC41NDg4NUwwLjc0Njk2LDAuMDI2OTdaIiBmaWxsPSIjRUUyNTUxIi8+PHBhdGggZD0iTS0wLjIzNzI4LDAuOTY1OTNMMC4yMzcyOCwwLjk2NTkzTC0wLjAwMDAwLDAuNzg2MzBaIiBmaWxsPSIjODcwQjJEIi8+PHBhdGggZD0iTTAuMDI3MjksMC43NzQzNUwwLjI1NjU2LDAuOTQ3OTFMMC41MzQ2NywwLjU5OTYyWiIgZmlsbD0iI0E1MTAzOSIvPjxwYXRoIGQ9Ik0wLjI4OTY4LDAuOTQ4MTFMMC42OTU0NSwwLjcxMzg0TDAuNTczODQsMC41OTIyM1oiIGZpbGw9IiNBRDEyM0MiLz48cGF0aCBkPSJNMC43MTM4NCwwLjY5NTQ1TDAuOTQ4MTEsMC4yODk2OEwwLjU5MjIzLDAuNTczODRaIiBmaWxsPSIjRTIxRDRDIi8+PHBhdGggZD0iTTAuNzc0MzUsMC4wMjcyOUwwLjU5OTYyLDAuNTM0NjdMMC45NDc5MSwwLjI1NjU2WiIgZmlsbD0iI0VDMjM0RiIvPjwvc3ZnPgo=" alt="" style="width: 42px; height: 42px">
+<span style="font-weight: 700; font-size: 17px; letter-spacing: 4px; color: #FFFFFF">OBIRIX</span>
+</a>
+<nav class="nav-desk" aria-label="Основная навигация" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 12px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase">
+<a href="#who" style="text-decoration: none">Для кого</a>
+<a href="#audit" style="text-decoration: none">Аудит</a>
+<a href="#services" style="text-decoration: none">Услуги</a>
+<a href="#process" style="text-decoration: none">Как работаем</a>
+<a href="#formats" style="text-decoration: none">Форматы</a>
+</nav>
+<a href="https://t.me/serjobirix" style="background: #E91E55; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 13px; letter-spacing: 1px; text-transform: uppercase; padding: 12px 18px; border-radius: 4px; min-height: 44px; display: inline-flex; align-items: center">Telegram</a>
+</div>
+</header>
+
+<section id="top" class="hero-bg">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px 96px">
+<p style="margin: 0 0 32px; display: inline-flex; align-items: center; gap: 10px; border: 1px solid #7A1034; color: #E91E55; font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; padding: 8px 16px; border-radius: 999px"><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #E91E55; display: inline-block"></span>Система продаж вместо разовых запусков</p>
+<h1 style="margin: 0; max-width: 1000px; font-weight: 700; font-size: clamp(40px, 5.6vw, 80px); line-height: 1.02; letter-spacing: -0.03em; color: #FFFFFF">Воронки продаж для малого бизнеса, экспертов и <span style="font-family: Georgia, serif; font-style: italic; font-weight: 400; color: #E91E55">консалтинг-проектов.</span></h1>
+<p style="margin: 32px 0 0; max-width: 640px; color: #8A8A98; font-size: 20px">Находим, где теряются клиенты, и пересобираем воронку с ИИ: ответ на заявку за минуту, автодожим, отчёт по цифрам. Старт — бесплатный аудит.</p>
+<div style="margin-top: 40px; display: flex; flex-wrap: wrap; gap: 12px">
+<a class="hero-btn" href="https://t.me/serjobirix" style="background: #E91E55; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 14px; letter-spacing: 1px; text-transform: uppercase; padding: 18px 28px; border-radius: 4px; min-height: 54px; display: inline-flex; align-items: center">Получить аудит в Telegram →</a>
+<a href="#who" style="border: 1px solid #1F1F2A; background: #0E0E14; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 14px; letter-spacing: 1px; text-transform: uppercase; padding: 18px 28px; border-radius: 4px; min-height: 54px; display: inline-flex; align-items: center">Для кого мы работаем</a>
+</div>
+</div>
+</section>
+
+<div class="ticker" style="background: #0E0E14; border-top: 1px solid #1F1F2A; border-bottom: 1px solid #1F1F2A; overflow: hidden">
+<p style="margin: 0; padding: 22px 24px; text-align: center; white-space: nowrap; font-weight: 700; font-size: 22px; letter-spacing: 2px; text-transform: uppercase; color: #FFFFFF">Аудит <span class="dot" aria-hidden="true" style="color: #E91E55; padding: 0 22px">•</span> Стратегия <span class="dot" aria-hidden="true" style="color: #E91E55; padding: 0 22px">•</span> Реклама <span class="dot" aria-hidden="true" style="color: #E91E55; padding: 0 22px">•</span> ИИ в продажах <span class="dot" aria-hidden="true" style="color: #E91E55; padding: 0 22px">•</span> Команда</p>
+</div>
+
+<section id="who" style="max-width: 1200px; margin: 0 auto; padding: 112px 24px 0">
+<p style="margin: 0 0 20px; display: flex; align-items: center; gap: 14px; color: #E91E55; font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase"><span aria-hidden="true" style="width: 32px; height: 1px; background: #E91E55; display: inline-block"></span>Для кого</p>
+<h2 style="margin: 0; max-width: 900px; font-weight: 700; font-size: clamp(32px, 3.6vw, 52px); line-height: 1.08; letter-spacing: -0.02em; color: #FFFFFF">Продажи уже есть, а <span style="font-family: Georgia, serif; font-style: italic; font-weight: 400; color: #E91E55">потока клиентов нет</span></h2>
+<div style="margin-top: 48px; display: flex; flex-wrap: wrap; gap: 1px; background: #1F1F2A; border: 1px solid #1F1F2A">
+<div style="flex: 1 1 270px; background: #0E0E14; padding: 36px 30px">
+<p style="margin: 0 0 24px; font-size: 13px; letter-spacing: 2px; color: #4A4A55">01</p>
+<h3 style="margin: 0 0 12px; font-size: 24px; font-weight: 700; letter-spacing: -0.01em; color: #FFFFFF">Малый и средний бизнес</h3>
+<p style="margin: 0 0 18px; color: #8A8A98; font-size: 16px">Заявки дорогие, нерегулярные или теряются до договора.</p>
+<p style="margin: 0; font-size: 13px; letter-spacing: 1px; text-transform: uppercase; color: #E8E8EE">Клиники · производство · ремонт · B2B-услуги</p>
+</div>
+<div style="flex: 1 1 270px; background: #0E0E14; padding: 36px 30px">
+<p style="margin: 0 0 24px; font-size: 13px; letter-spacing: 2px; color: #4A4A55">02</p>
+<h3 style="margin: 0 0 12px; font-size: 24px; font-weight: 700; letter-spacing: -0.01em; color: #FFFFFF">Эксперты и онлайн-школы</h3>
+<p style="margin: 0 0 18px; color: #8A8A98; font-size: 16px">Продажи держатся на одном канале, лид дорожает с каждым запуском.</p>
+<p style="margin: 0; font-size: 13px; letter-spacing: 1px; text-transform: uppercase; color: #E8E8EE">Курсы · наставничество · коучинг</p>
+</div>
+<div style="flex: 1 1 270px; background: #0E0E14; padding: 36px 30px">
+<p style="margin: 0 0 24px; font-size: 13px; letter-spacing: 2px; color: #4A4A55">03</p>
+<h3 style="margin: 0 0 12px; font-size: 24px; font-weight: 700; letter-spacing: -0.01em; color: #FFFFFF">Консультанты и интерим-менеджеры</h3>
+<p style="margin: 0 0 18px; color: #8A8A98; font-size: 16px">Клиенты приходят только по знакомству — и непонятно, откуда придут следующие.</p>
+<p style="margin: 0; font-size: 13px; letter-spacing: 1px; text-transform: uppercase; color: #E8E8EE">Финансы · стратегия · право · HR</p>
+</div>
+<div style="flex: 1 1 270px; background: #0E0E14; padding: 36px 30px">
+<p style="margin: 0 0 24px; font-size: 13px; letter-spacing: 2px; color: #4A4A55">04</p>
+<h3 style="margin: 0 0 12px; font-size: 24px; font-weight: 700; letter-spacing: -0.01em; color: #FFFFFF">Стартапы с первой выручкой</h3>
+<p style="margin: 0 0 18px; color: #8A8A98; font-size: 16px">Продаёт только основатель. Нужна воронка, которая работает без него.</p>
+<p style="margin: 0; font-size: 13px; letter-spacing: 1px; text-transform: uppercase; color: #E8E8EE">SaaS · сервисы · D2C</p>
+</div>
+</div>
+<div style="margin-top: 24px; display: flex; flex-wrap: wrap; gap: 12px 40px; font-size: 16px">
+<p style="margin: 0"><strong style="color: #FFFFFF">Подходит,</strong> <span style="color: #8A8A98">если продаёте через заявки, звонки или переписку.</span></p>
+<p style="margin: 0"><strong style="color: #FFFFFF">Не подходит,</strong> <span style="color: #8A8A98">если ещё нет продукта или первых продаж.</span></p>
+</div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 112px 24px 0">
+<p style="margin: 0 0 20px; display: flex; align-items: center; gap: 14px; color: #E91E55; font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase"><span aria-hidden="true" style="width: 32px; height: 1px; background: #E91E55; display: inline-block"></span>Где теряются деньги</p>
+<h2 style="margin: 0; max-width: 900px; font-weight: 700; font-size: clamp(32px, 3.6vw, 52px); line-height: 1.08; letter-spacing: -0.02em; color: #FFFFFF">Деньги теряются не в рекламе, а <span style="font-family: Georgia, serif; font-style: italic; font-weight: 400; color: #E91E55">до и после неё</span></h2>
+<div style="margin-top: 48px; display: flex; flex-wrap: wrap; gap: 0 48px; border-top: 1px solid #1F1F2A">
+<div style="flex: 1 1 480px; display: flex; gap: 24px; padding: 22px 0; border-bottom: 1px solid #1F1F2A"><span style="font-family: Georgia, serif; font-style: italic; color: #E91E55; font-size: 22px; min-width: 34px">01</span><p style="margin: 0"><strong style="color: #FFFFFF">Оффер не цепляет.</strong> <span style="color: #8A8A98">За 5 секунд непонятно, чем вы лучше конкурентов.</span></p></div>
+<div style="flex: 1 1 480px; display: flex; gap: 24px; padding: 22px 0; border-bottom: 1px solid #1F1F2A"><span style="font-family: Georgia, serif; font-style: italic; color: #E91E55; font-size: 22px; min-width: 34px">02</span><p style="margin: 0"><strong style="color: #FFFFFF">Реклама льёт не туда.</strong> <span style="color: #8A8A98">Заявки есть, целевых мало.</span></p></div>
+<div style="flex: 1 1 480px; display: flex; gap: 24px; padding: 22px 0; border-bottom: 1px solid #1F1F2A"><span style="font-family: Georgia, serif; font-style: italic; color: #E91E55; font-size: 22px; min-width: 34px">03</span><p style="margin: 0"><strong style="color: #FFFFFF">Сайт не продаёт.</strong> <span style="color: #8A8A98">Заходят и уходят без заявки.</span></p></div>
+<div style="flex: 1 1 480px; display: flex; gap: 24px; padding: 22px 0; border-bottom: 1px solid #1F1F2A"><span style="font-family: Georgia, serif; font-style: italic; color: #E91E55; font-size: 22px; min-width: 34px">04</span><p style="margin: 0"><strong style="color: #FFFFFF">Медленный ответ.</strong> <span style="color: #8A8A98">Через час клиент уже у конкурента.</span></p></div>
+<div style="flex: 1 1 480px; display: flex; gap: 24px; padding: 22px 0; border-bottom: 1px solid #1F1F2A"><span style="font-family: Georgia, serif; font-style: italic; color: #E91E55; font-size: 22px; min-width: 34px">05</span><p style="margin: 0"><strong style="color: #FFFFFF">Нет дожима.</strong> <span style="color: #8A8A98">«Подумаю» заканчивается тишиной.</span></p></div>
+<div style="flex: 1 1 480px; display: flex; gap: 24px; padding: 22px 0; border-bottom: 1px solid #1F1F2A"><span style="font-family: Georgia, serif; font-style: italic; color: #E91E55; font-size: 22px; min-width: 34px">06</span><p style="margin: 0"><strong style="color: #FFFFFF">Нет цифр.</strong> <span style="color: #8A8A98">Неизвестно, сколько стоит клиент и какой канал окупается.</span></p></div>
+<div style="flex: 1 1 480px; display: flex; gap: 24px; padding: 22px 0; border-bottom: 1px solid #1F1F2A"><span style="font-family: Georgia, serif; font-style: italic; color: #E91E55; font-size: 22px; min-width: 34px">07</span><p style="margin: 0"><strong style="color: #FFFFFF">Некому заниматься.</strong> <span style="color: #8A8A98">Маркетолога нет, фрилансеры меняются.</span></p></div>
+<div style="flex: 1 1 480px; display: flex; align-items: center; padding: 22px 0; border-bottom: 1px solid #1F1F2A"><a class="tap" href="https://t.me/serjobirix" style="color: #E91E55; font-weight: 600; font-size: 14px; letter-spacing: 1px; text-transform: uppercase; text-decoration: none">Найти утечки в моей воронке →</a></div>
+</div>
+</section>
+
+<section id="audit" style="max-width: 1200px; margin: 0 auto; padding: 112px 24px 0">
+<div style="background: #0E0E14; border: 1px solid #1F1F2A; display: flex; flex-wrap: wrap">
+<div style="flex: 999 1 520px; min-width: 0; padding: clamp(28px, 4vw, 56px)">
+<p style="margin: 0 0 20px; display: flex; align-items: center; gap: 14px; color: #E91E55; font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase"><span aria-hidden="true" style="width: 32px; height: 1px; background: #E91E55; display: inline-block"></span>Бесплатный аудит</p>
+<h2 style="margin: 0; font-weight: 700; font-size: clamp(30px, 3.2vw, 44px); line-height: 1.08; letter-spacing: -0.02em; color: #FFFFFF">Проходим ваш путь <span style="font-family: Georgia, serif; font-style: italic; font-weight: 400; color: #E91E55">глазами клиента</span></h2>
+<p style="margin: 18px 0 0; color: #8A8A98">От рекламы до оплаты — и находим 3 главные утечки.</p>
+<a class="mob-only" href="https://t.me/serjobirix" style="display: none; margin-top: 24px; background: #E91E55; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 14px; letter-spacing: 1px; text-transform: uppercase; padding: 18px 24px; border-radius: 4px; min-height: 54px; align-items: center; justify-content: center">Написать «Аудит» в Telegram →</a>
+<div style="margin-top: 36px; display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 1 1 240px">
+<p style="margin: 0 0 14px; font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #FFFFFF">Что проверяем</p>
+<ul style="margin: 0; padding-left: 18px; color: #8A8A98; font-size: 16px; display: flex; flex-direction: column; gap: 6px">
+<li>Оффер и позиционирование</li>
+<li>Рекламу и трафик</li>
+<li>Сайт и соцсети</li>
+<li>Скорость ответа — оставляем тестовую заявку</li>
+<li>Дожим и повторные касания</li>
+<li>Отзывы и аналитику</li>
+</ul>
+</div>
+<div style="flex: 1 1 240px">
+<p style="margin: 0 0 14px; font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #FFFFFF">Что получите</p>
+<ul style="margin: 0; padding-left: 18px; color: #8A8A98; font-size: 16px; display: flex; flex-direction: column; gap: 6px">
+<li>Видеоразбор на 15–20 минут</li>
+<li>Оценку каждого этапа воронки</li>
+<li>3 главные утечки и их цену</li>
+<li>План на 90 дней</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="audit-cta" style="flex: 1 1 340px; background: #14141C; border-left: 1px solid #1F1F2A; padding: clamp(28px, 4vw, 48px); display: flex; flex-direction: column; gap: 22px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #FFFFFF">Как получить аудит</p>
+<div style="display: flex; gap: 16px"><span style="font-family: Georgia, serif; font-style: italic; color: #E91E55; font-size: 22px; min-width: 30px">01</span><p style="margin: 0; color: #E8E8EE; font-size: 16px">Напишите «Аудит» в Telegram</p></div>
+<div style="display: flex; gap: 16px"><span style="font-family: Georgia, serif; font-style: italic; color: #E91E55; font-size: 22px; min-width: 30px">02</span><p style="margin: 0; color: #E8E8EE; font-size: 16px">Пришлите ссылку на сайт или профиль</p></div>
+<div style="display: flex; gap: 16px"><span style="font-family: Georgia, serif; font-style: italic; color: #E91E55; font-size: 22px; min-width: 30px">03</span><p style="margin: 0; color: #E8E8EE; font-size: 16px">Получите видеоразбор и план</p></div>
+<a href="https://t.me/serjobirix" style="margin-top: 6px; background: #E91E55; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 14px; letter-spacing: 1px; text-transform: uppercase; padding: 18px 24px; border-radius: 4px; min-height: 54px; display: flex; align-items: center; justify-content: center">Написать в Telegram →</a>
+<p style="margin: 0; text-align: center; font-size: 15px; color: #8A8A98">@serjobirix</p>
+<p style="margin: 0; padding-top: 18px; border-top: 1px solid #1F1F2A; font-size: 14px; color: #8A8A98">Бесплатно, если у вас уже есть продажи. Без обязательств — план остаётся у вас.</p>
+</div>
+</div>
+</section>
+
+<section id="services" style="max-width: 1200px; margin: 0 auto; padding: 112px 24px 0">
+<p style="margin: 0 0 20px; display: flex; align-items: center; gap: 14px; color: #E91E55; font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase"><span aria-hidden="true" style="width: 32px; height: 1px; background: #E91E55; display: inline-block"></span>Что мы делаем</p>
+<h2 style="margin: 0; max-width: 900px; font-weight: 700; font-size: clamp(32px, 3.6vw, 52px); line-height: 1.08; letter-spacing: -0.02em; color: #FFFFFF">Вся воронка — <span style="font-family: Georgia, serif; font-style: italic; font-weight: 400; color: #E91E55">в одних руках</span></h2>
+<p style="margin: 18px 0 0; max-width: 640px; color: #8A8A98; font-size: 19px">От первого касания до оплаты.</p>
+<div style="margin-top: 48px; display: flex; flex-wrap: wrap; gap: 1px; background: #1F1F2A; border: 1px solid #1F1F2A">
+<div style="flex: 1 1 360px; background: #0E0E14; padding: 36px 30px"><p style="margin: 0 0 24px; font-size: 13px; letter-spacing: 2px; color: #4A4A55">01</p><h3 style="margin: 0 0 12px; font-size: 24px; font-weight: 700; color: #FFFFFF">Стратегия и оффер</h3><p style="margin: 0; color: #8A8A98; font-size: 16px">Позиционирование, оффер, цены, каналы.</p></div>
+<div style="flex: 1 1 360px; background: #0E0E14; padding: 36px 30px"><p style="margin: 0 0 24px; font-size: 13px; letter-spacing: 2px; color: #4A4A55">02</p><h3 style="margin: 0 0 12px; font-size: 24px; font-weight: 700; color: #FFFFFF">Реклама и трафик</h3><p style="margin: 0; color: #8A8A98; font-size: 16px">Директ, Telegram Ads, таргет, посевы, B2B-аутрич.</p></div>
+<div style="flex: 1 1 360px; background: #0E0E14; padding: 36px 30px"><p style="margin: 0 0 24px; font-size: 13px; letter-spacing: 2px; color: #4A4A55">03</p><h3 style="margin: 0 0 12px; font-size: 24px; font-weight: 700; color: #FFFFFF">Посадочные и прогрев</h3><p style="margin: 0; color: #8A8A98; font-size: 16px">Лендинги, квизы, лид-магниты, Telegram-боты, рассылки.</p></div>
+<div style="flex: 1 1 360px; background: #0E0E14; padding: 36px 30px"><p style="margin: 0 0 24px; font-size: 13px; letter-spacing: 2px; color: #4A4A55">04</p><h3 style="margin: 0 0 12px; font-size: 24px; font-weight: 700; color: #FFFFFF">ИИ в продажах</h3><p style="margin: 0; color: #8A8A98; font-size: 16px">Ответ на заявку за минуту, квалификация, автодожим, анализ звонков.</p></div>
+<div style="flex: 1 1 360px; background: #0E0E14; padding: 36px 30px"><p style="margin: 0 0 24px; font-size: 13px; letter-spacing: 2px; color: #4A4A55">05</p><h3 style="margin: 0 0 12px; font-size: 24px; font-weight: 700; color: #FFFFFF">CRM и аналитика</h3><p style="margin: 0; color: #8A8A98; font-size: 16px">CRM, сквозная аналитика, юнит-экономика, отчёт раз в неделю.</p></div>
+<div style="flex: 1 1 360px; background: #0E0E14; padding: 36px 30px"><p style="margin: 0 0 24px; font-size: 13px; letter-spacing: 2px; color: #4A4A55">06</p><h3 style="margin: 0 0 12px; font-size: 24px; font-weight: 700; color: #FFFFFF">Команда под ключ</h3><p style="margin: 0; color: #8A8A98; font-size: 16px">Нанимаем маркетолога, SMM, трафик-менеджера или РОПа — или закрываем роль своими людьми.</p></div>
+</div>
+</section>
+
+<section style="margin-top: 112px; border-top: 1px solid #1F1F2A; border-bottom: 1px solid #1F1F2A; background: #0A0A0F">
+<div style="max-width: 1200px; margin: 0 auto; padding: 56px 24px; display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 1 1 140px"><p style="margin: 0; font-family: Georgia, serif; font-size: 56px; line-height: 1; letter-spacing: -0.02em; color: #E91E55">9 лет</p><p style="margin: 14px 0 0; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: #8A8A98">в performance-маркетинге</p></div>
+<div style="flex: 1 1 140px"><p style="margin: 0; font-family: Georgia, serif; font-size: 56px; line-height: 1; letter-spacing: -0.02em; color: #E91E55">50+</p><p style="margin: 14px 0 0; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: #8A8A98">специалистов в сети</p></div>
+<div style="flex: 1 1 140px"><p style="margin: 0; font-family: Georgia, serif; font-size: 56px; line-height: 1; letter-spacing: -0.02em; color: #E91E55">1 мин</p><p style="margin: 14px 0 0; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: #8A8A98">ответ ИИ на новую заявку</p></div>
+</div>
+</section>
+
+<section id="process" style="max-width: 1200px; margin: 0 auto; padding: 112px 24px 0; display: flex; flex-wrap: wrap; gap: 48px 80px">
+<div style="flex: 1 1 380px">
+<p style="margin: 0 0 20px; display: flex; align-items: center; gap: 14px; color: #E91E55; font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase"><span aria-hidden="true" style="width: 32px; height: 1px; background: #E91E55; display: inline-block"></span>Как работаем</p>
+<h2 style="margin: 0; font-weight: 700; font-size: clamp(32px, 3.6vw, 52px); line-height: 1.08; letter-spacing: -0.02em; color: #FFFFFF">Не консультанты со слайдами, а <span style="font-family: Georgia, serif; font-style: italic; font-weight: 400; color: #E91E55">команда на исполнение</span></h2>
+<p style="margin: 22px 0 0; color: #8A8A98; font-size: 18px">Сами запускаем и отвечаем за цифры. Бюджет — отдельно от гонорара, доступы — у вас.</p>
+</div>
+<ol style="flex: 1 1 480px; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 28px">
+<li style="display: flex; gap: 24px"><span style="font-family: Georgia, serif; font-style: italic; color: #E91E55; font-size: 28px; min-width: 40px; line-height: 1.1">01</span><div><h3 style="margin: 0 0 6px; font-size: 20px; font-weight: 700; color: #FFFFFF">Аудит</h3><p style="margin: 0; color: #8A8A98; font-size: 16px">Находим утечки и считаем их цену. Бесплатно.</p></div></li>
+<li style="display: flex; gap: 24px"><span style="font-family: Georgia, serif; font-style: italic; color: #E91E55; font-size: 28px; min-width: 40px; line-height: 1.1">02</span><div><h3 style="margin: 0 0 6px; font-size: 20px; font-weight: 700; color: #FFFFFF">Стратегия</h3><p style="margin: 0; color: #8A8A98; font-size: 16px">Приоритеты, метрики, бюджет. Фиксируем стартовые цифры.</p></div></li>
+<li style="display: flex; gap: 24px"><span style="font-family: Georgia, serif; font-style: italic; color: #E91E55; font-size: 28px; min-width: 40px; line-height: 1.1">03</span><div><h3 style="margin: 0 0 6px; font-size: 20px; font-weight: 700; color: #FFFFFF">Быстрые победы</h3><p style="margin: 0; color: #8A8A98; font-size: 16px">За 2 недели чиним самое дорогое: обработку заявок, оффер, посадочную.</p></div></li>
+<li style="display: flex; gap: 24px"><span style="font-family: Georgia, serif; font-style: italic; color: #E91E55; font-size: 28px; min-width: 40px; line-height: 1.1">04</span><div><h3 style="margin: 0 0 6px; font-size: 20px; font-weight: 700; color: #FFFFFF">Запуск и тесты</h3><p style="margin: 0; color: #8A8A98; font-size: 16px">Небольшой бюджет, проверка гипотез. Масштабируем только по данным.</p></div></li>
+<li style="display: flex; gap: 24px"><span style="font-family: Georgia, serif; font-style: italic; color: #E91E55; font-size: 28px; min-width: 40px; line-height: 1.1">05</span><div><h3 style="margin: 0 0 6px; font-size: 20px; font-weight: 700; color: #FFFFFF">Масштаб и передача</h3><p style="margin: 0; color: #8A8A98; font-size: 16px">Растим рабочие каналы, нанимаем команду, передаём систему. Или остаёмся на сопровождении.</p></div></li>
+</ol>
+</section>
+
+<section id="formats" style="max-width: 1200px; margin: 0 auto; padding: 112px 24px 0">
+<p style="margin: 0 0 20px; display: flex; align-items: center; gap: 14px; color: #E91E55; font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase"><span aria-hidden="true" style="width: 32px; height: 1px; background: #E91E55; display: inline-block"></span>Форматы работы</p>
+<h2 style="margin: 0; max-width: 900px; font-weight: 700; font-size: clamp(32px, 3.6vw, 52px); line-height: 1.08; letter-spacing: -0.02em; color: #FFFFFF">Начинаем с малого, растём, когда <span style="font-family: Georgia, serif; font-style: italic; font-weight: 400; color: #E91E55">цифры подтвердятся</span></h2>
+<p style="margin: 18px 0 0; color: #8A8A98; font-size: 19px">Цену считаем после аудита.</p>
+<div style="margin-top: 48px; display: flex; flex-wrap: wrap; gap: 1px; background: #1F1F2A; border: 1px solid #1F1F2A">
+<div style="flex: 1 1 360px; background: #14141C; padding: 36px 30px; box-shadow: inset 0 2px 0 #E91E55"><p style="margin: 0 0 20px; font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #E91E55">Бесплатно</p><h3 style="margin: 0 0 10px; font-size: 22px; font-weight: 700; color: #FFFFFF">Аудит воронки</h3><p style="margin: 0; color: #8A8A98; font-size: 16px">Видеоразбор, 3 утечки, план на 90 дней.</p></div>
+<div style="flex: 1 1 360px; background: #0E0E14; padding: 36px 30px"><p style="margin: 0 0 20px; font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #4A4A55">Старт</p><h3 style="margin: 0 0 10px; font-size: 22px; font-weight: 700; color: #FFFFFF">Стратегическая сессия</h3><p style="margin: 0; color: #8A8A98; font-size: 16px">Оффер, каналы, пошаговый план. Засчитывается в проект.</p></div>
+<div style="flex: 1 1 360px; background: #0E0E14; padding: 36px 30px"><p style="margin: 0 0 20px; font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #4A4A55">30 дней</p><h3 style="margin: 0 0 10px; font-size: 22px; font-weight: 700; color: #FFFFFF">Воронка для эксперта</h3><p style="margin: 0; color: #8A8A98; font-size: 16px">Оффер, упаковка, трафик, бот с прогревом, CRM.</p></div>
+<div style="flex: 1 1 360px; background: #0E0E14; padding: 36px 30px"><p style="margin: 0 0 20px; font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #4A4A55">60 дней</p><h3 style="margin: 0 0 10px; font-size: 22px; font-weight: 700; color: #FFFFFF">Пересборка воронки для бизнеса</h3><p style="margin: 0; color: #8A8A98; font-size: 16px">Стратегия, реклама, посадочные, ИИ-обработка заявок, аналитика.</p></div>
+<div style="flex: 1 1 360px; background: #0E0E14; padding: 36px 30px"><p style="margin: 0 0 20px; font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #4A4A55">От 3 месяцев</p><h3 style="margin: 0 0 10px; font-size: 22px; font-weight: 700; color: #FFFFFF">Сопровождение</h3><p style="margin: 0; color: #8A8A98; font-size: 16px">Реклама, воронка, тесты, отчёт раз в неделю.</p></div>
+<div style="flex: 1 1 360px; background: #0E0E14; padding: 36px 30px"><p style="margin: 0 0 20px; font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #4A4A55">Найм</p><h3 style="margin: 0 0 10px; font-size: 22px; font-weight: 700; color: #FFFFFF">Команда под ключ</h3><p style="margin: 0; color: #8A8A98; font-size: 16px">Подбор маркетолога, SMM, трафик-менеджера или РОПа с гарантийной заменой.</p></div>
+</div>
+</section>
+
+<section style="max-width: 900px; margin: 0 auto; padding: 112px 24px 0">
+<p style="margin: 0 0 20px; display: flex; align-items: center; gap: 14px; color: #E91E55; font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase"><span aria-hidden="true" style="width: 32px; height: 1px; background: #E91E55; display: inline-block"></span>Вопросы</p>
+<h2 style="margin: 0 0 32px; font-weight: 700; font-size: clamp(32px, 3.6vw, 52px); line-height: 1.08; letter-spacing: -0.02em; color: #FFFFFF">Частые <span style="font-family: Georgia, serif; font-style: italic; font-weight: 400; color: #E91E55">вопросы</span></h2>
+<details style="border-top: 1px solid #1F1F2A; padding: 22px 0"><summary style="font-weight: 700; font-size: 19px; color: #FFFFFF">Аудит правда бесплатный?</summary><p style="margin: 12px 0 0; color: #8A8A98">Да. Вы видите нашу работу до оплаты, а план остаётся у вас.</p></details>
+<details style="border-top: 1px solid #1F1F2A; padding: 22px 0"><summary style="font-weight: 700; font-size: 19px; color: #FFFFFF">У нас небольшой бизнес. Возьмётесь?</summary><p style="margin: 12px 0 0; color: #8A8A98">Да, если есть продажи. Часто хватает стратегической сессии.</p></details>
+<details style="border-top: 1px solid #1F1F2A; padding: 22px 0"><summary style="font-weight: 700; font-size: 19px; color: #FFFFFF">Работаете с инфобизнесом и экспертами?</summary><p style="margin: 12px 0 0; color: #8A8A98">Да: школы, авторы курсов, коучи, консультанты. Строим воронки, которые продают между запусками.</p></details>
+<details style="border-top: 1px solid #1F1F2A; padding: 22px 0"><summary style="font-weight: 700; font-size: 19px; color: #FFFFFF">Что вы гарантируете?</summary><p style="margin: 12px 0 0; color: #8A8A98">Метрики, которыми управляем: стоимость заявки, скорость ответа, конверсию по этапам.</p></details>
+<details style="border-top: 1px solid #1F1F2A; padding: 22px 0"><summary style="font-weight: 700; font-size: 19px; color: #FFFFFF">Какой нужен рекламный бюджет?</summary><p style="margin: 12px 0 0; color: #8A8A98">Назовём после аудита. Иногда стартуем без рекламы — с аутрича и обработки заявок.</p></details>
+<details style="border-top: 1px solid #1F1F2A; border-bottom: 1px solid #1F1F2A; padding: 22px 0"><summary style="font-weight: 700; font-size: 19px; color: #FFFFFF">Что остаётся после проекта?</summary><p style="margin: 12px 0 0; color: #8A8A98">Работающая система, доступы, инструкции и, если нужно, нанятая команда.</p></details>
+</section>
+
+<section class="hero-bg" style="margin-top: 112px; border-top: 1px solid #1F1F2A">
+<div style="max-width: 1200px; margin: 0 auto; padding: 112px 24px; text-align: center">
+<h2 style="margin: 0 auto; max-width: 900px; font-weight: 700; font-size: clamp(36px, 4.4vw, 64px); line-height: 1.05; letter-spacing: -0.03em; color: #FFFFFF">Узнайте, сколько клиентов теряет ваша <span style="font-family: Georgia, serif; font-style: italic; font-weight: 400; color: #E91E55">воронка.</span></h2>
+<p style="margin: 24px auto 0; max-width: 560px; color: #8A8A98; font-size: 19px">Напишите «Аудит» в Telegram — пришлём видеоразбор и план на 90 дней. Бесплатно.</p>
+<a href="https://t.me/serjobirix" style="margin-top: 40px; background: #E91E55; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 14px; letter-spacing: 1px; text-transform: uppercase; padding: 20px 32px; border-radius: 4px; min-height: 56px; display: inline-flex; align-items: center">Написать в Telegram →</a>
+</div>
+</section>
+
+<footer style="border-top: 1px solid #1F1F2A; background: #0A0A0F">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 48px; display: flex; flex-wrap: wrap; gap: 40px 32px">
+<div style="flex: 2 1 320px; display: flex; flex-direction: column; gap: 20px">
+<a href="#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none">
+<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii0wLjk4IC0wLjk4IDEuOTYgMS45NiIgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiPjxwYXRoIGQ9Ik0tMC45NjU5LDAuMjU4OEwtMC43MDcxLDAuNzA3MUwtMC4yNTg4LDAuOTY1OUwwLjI1ODgsMC45NjU5TDAuNzA3MSwwLjcwNzFMMC45NjU5LDAuMjU4OEwwLjk2NTksLTAuMjU4OEwwLjcwNzEsLTAuNzA3MUwwLjI1ODgsLTAuOTY1OUwtMC4yNTg4LC0wLjk2NTlMLTAuNzA3MSwtMC43MDcxTC0wLjk2NTksLTAuMjU4OFoiIGZpbGw9IiMwMDAiLz48cGF0aCBkPSJNLTAuMjQwMTAsLTAuMjU4NDhMMC4yNTg0OCwwLjI0MDEwTDAuMzU1NzQsLTAuMzU1NzRaIiBmaWxsPSIjRjMzNzVFIi8+PHBhdGggZD0iTS0wLjI1ODQ4LC0wLjI0MDEwTC0wLjM1NTc0LDAuMzU1NzRMMC4yNDAxMCwwLjI1ODQ4WiIgZmlsbD0iI0REMUQ0QyIvPjxwYXRoIGQ9Ik0wLjc0NzgwLC0wLjAwMjkyTDAuMzgwMzksLTAuMzQ1NDBMMC4yODQyOCwwLjI0MzQ0WiIgZmlsbD0iI0ZCNDA2NCIvPjxwYXRoIGQ9Ik0wLjM5MDE5LC0wLjM3MTgxTDAuNzQwNzQsLTAuMDQ1MDVMMC41NjcyNCwtMC41NDg4NVoiIGZpbGw9IiNGRjUzNzMiLz48cGF0aCBkPSJNMC4zNzE4MSwtMC4zOTAxOUwwLjU0ODg1LC0wLjU2NzI0TDAuMDQ1MDUsLTAuNzQwNzRaIiBmaWxsPSIjRkY1Njc1Ii8+PHBhdGggZD0iTTAuOTY1OTMsMC4yMzcyOEwwLjk2NTkzLC0wLjIzNzI4TDAuNzg2MzAsLTAuMDAwMDBaIiBmaWxsPSIjRkQyQzU0Ii8+PHBhdGggZD0iTTAuNzc0MzUsLTAuMDI3MjlMMC45NDc5MSwtMC4yNTY1NkwwLjU5OTYyLC0wLjUzNDY3WiIgZmlsbD0iI0ZGNDU2OCIvPjxwYXRoIGQ9Ik0wLjk0ODExLC0wLjI4OTY4TDAuNzEzODQsLTAuNjk1NDVMMC41OTIyMywtMC41NzM4NFoiIGZpbGw9IiNGRjQ5NkIiLz48cGF0aCBkPSJNMC42OTU0NSwtMC43MTM4NEwwLjI4OTY4LC0wLjk0ODExTDAuNTczODQsLTAuNTkyMjNaIiBmaWxsPSIjRkY0QjZDIi8+PHBhdGggZD0iTTAuMDI3MjksLTAuNzc0MzVMMC41MzQ2NywtMC41OTk2MkwwLjI1NjU2LC0wLjk0NzkxWiIgZmlsbD0iI0ZGNDc2QSIvPjxwYXRoIGQ9Ik0wLjAwMjkyLC0wLjc0NzgwTC0wLjI0MzQ0LC0wLjI4NDI4TDAuMzQ1NDAsLTAuMzgwMzlaIiBmaWxsPSIjRkM0MzY3Ii8+PHBhdGggZD0iTS0wLjI3MDQ2LC0wLjI4ODg0TC0wLjAyNjk3LC0wLjc0Njk2TC0wLjU0ODg1LC0wLjU2NzI0WiIgZmlsbD0iI0YwMjc1MiIvPjxwYXRoIGQ9Ik0tMC4yODg4NCwtMC4yNzA0NkwtMC41NjcyNCwtMC41NDg4NUwtMC43NDY5NiwtMC4wMjY5N1oiIGZpbGw9IiNDQTE4NDUiLz48cGF0aCBkPSJNMC4yMzcyOCwtMC45NjU5M0wtMC4yMzcyOCwtMC45NjU5M0wwLjAwMDAwLC0wLjc4NjMwWiIgZmlsbD0iI0ZGMkU1NiIvPjxwYXRoIGQ9Ik0tMC4wMjcyOSwtMC43NzQzNUwtMC4yNTY1NiwtMC45NDc5MUwtMC41MzQ2NywtMC41OTk2MloiIGZpbGw9IiNFRjI0NTAiLz48cGF0aCBkPSJNLTAuMjg5NjgsLTAuOTQ4MTFMLTAuNjk1NDUsLTAuNzEzODRMLTAuNTczODQsLTAuNTkyMjNaIiBmaWxsPSIjRTUxRjREIi8+PHBhdGggZD0iTS0wLjcxMzg0LC0wLjY5NTQ1TC0wLjk0ODExLC0wLjI4OTY4TC0wLjU5MjIzLC0wLjU3Mzg0WiIgZmlsbD0iI0IzMTMzRSIvPjxwYXRoIGQ9Ik0tMC43NzQzNSwtMC4wMjcyOUwtMC41OTk2MiwtMC41MzQ2N0wtMC45NDc5MSwtMC4yNTY1NloiIGZpbGw9IiNBQTExM0IiLz48cGF0aCBkPSJNLTAuNzQ3ODAsMC4wMDI5MkwtMC4zODAzOSwwLjM0NTQwTC0wLjI4NDI4LC0wLjI0MzQ0WiIgZmlsbD0iI0JGMTU0MSIvPjxwYXRoIGQ9Ik0tMC4zOTAxOSwwLjM3MTgxTC0wLjc0MDc0LDAuMDQ1MDVMLTAuNTY3MjQsMC41NDg4NVoiIGZpbGw9IiM5OTBFMzUiLz48cGF0aCBkPSJNLTAuMzcxODEsMC4zOTAxOUwtMC41NDg4NSwwLjU2NzI0TC0wLjA0NTA1LDAuNzQwNzRaIiBmaWxsPSIjOTgwRTM1Ii8+PHBhdGggZD0iTS0wLjk2NTkzLC0wLjIzNzI4TC0wLjk2NTkzLDAuMjM3MjhMLTAuNzg2MzAsLTAuMDAwMDBaIiBmaWxsPSIjOEEwQzJGIi8+PHBhdGggZD0iTS0wLjc3NDM1LDAuMDI3MjlMLTAuOTQ3OTEsMC4yNTY1NkwtMC41OTk2MiwwLjUzNDY3WiIgZmlsbD0iIzdGMEEyQSIvPjxwYXRoIGQ9Ik0tMC45NDgxMSwwLjI4OTY4TC0wLjcxMzg0LDAuNjk1NDVMLTAuNTkyMjMsMC41NzM4NFoiIGZpbGw9IiM3NDA5MjYiLz48cGF0aCBkPSJNLTAuNjk1NDUsMC43MTM4NEwtMC4yODk2OCwwLjk0ODExTC0wLjU3Mzg0LDAuNTkyMjNaIiBmaWxsPSIjNzMwOTI1Ii8+PHBhdGggZD0iTS0wLjAyNzI5LDAuNzc0MzVMLTAuNTM0NjcsMC41OTk2MkwtMC4yNTY1NiwwLjk0NzkxWiIgZmlsbD0iIzdEMEEyOSIvPjxwYXRoIGQ9Ik0tMC4wMDI5MiwwLjc0NzgwTDAuMjQzNDQsMC4yODQyOEwtMC4zNDU0MCwwLjM4MDM5WiIgZmlsbD0iI0JEMTU0MSIvPjxwYXRoIGQ9Ik0wLjI3MDQ2LDAuMjg4ODRMMC4wMjY5NywwLjc0Njk2TDAuNTQ4ODUsMC41NjcyNFoiIGZpbGw9IiNDNzE3NDQiLz48cGF0aCBkPSJNMC4yODg4NCwwLjI3MDQ2TDAuNTY3MjQsMC41NDg4NUwwLjc0Njk2LDAuMDI2OTdaIiBmaWxsPSIjRUUyNTUxIi8+PHBhdGggZD0iTS0wLjIzNzI4LDAuOTY1OTNMMC4yMzcyOCwwLjk2NTkzTC0wLjAwMDAwLDAuNzg2MzBaIiBmaWxsPSIjODcwQjJEIi8+PHBhdGggZD0iTTAuMDI3MjksMC43NzQzNUwwLjI1NjU2LDAuOTQ3OTFMMC41MzQ2NywwLjU5OTYyWiIgZmlsbD0iI0E1MTAzOSIvPjxwYXRoIGQ9Ik0wLjI4OTY4LDAuOTQ4MTFMMC42OTU0NSwwLjcxMzg0TDAuNTczODQsMC41OTIyM1oiIGZpbGw9IiNBRDEyM0MiLz48cGF0aCBkPSJNMC43MTM4NCwwLjY5NTQ1TDAuOTQ4MTEsMC4yODk2OEwwLjU5MjIzLDAuNTczODRaIiBmaWxsPSIjRTIxRDRDIi8+PHBhdGggZD0iTTAuNzc0MzUsMC4wMjcyOUwwLjU5OTYyLDAuNTM0NjdMMC45NDc5MSwwLjI1NjU2WiIgZmlsbD0iI0VDMjM0RiIvPjwvc3ZnPgo=" alt="" style="width: 46px; height: 46px">
+<span style="font-weight: 700; font-size: 18px; letter-spacing: 4px; color: #FFFFFF">OBIRIX</span>
+</a>
+<p style="margin: 0; max-width: 340px; font-size: 20px; font-weight: 700; line-height: 1.25; letter-spacing: -0.01em; color: #FFFFFF">Система продаж вместо <span style="font-family: Georgia, serif; font-style: italic; font-weight: 400; color: #E91E55">разовых запусков</span></p>
+<p style="margin: 0; max-width: 340px; color: #8A8A98; font-size: 15px">Для малого бизнеса, экспертов и консалтинг-проектов. Старт — бесплатный аудит.</p>
+<a href="https://t.me/serjobirix" style="align-self: flex-start; background: #E91E55; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 13px; letter-spacing: 1px; text-transform: uppercase; padding: 14px 20px; border-radius: 4px; min-height: 48px; display: inline-flex; align-items: center">Получить аудит →</a>
+</div>
+<nav aria-label="Разделы" style="flex: 1 1 140px">
+<p style="margin: 0 0 18px; font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #E91E55">Разделы</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 15px">
+<li><a href="#who" style="text-decoration: none; color: #8A8A98">Для кого</a></li>
+<li><a href="#audit" style="text-decoration: none; color: #8A8A98">Бесплатный аудит</a></li>
+<li><a href="#services" style="text-decoration: none; color: #8A8A98">Что мы делаем</a></li>
+<li><a href="#process" style="text-decoration: none; color: #8A8A98">Как работаем</a></li>
+<li><a href="#formats" style="text-decoration: none; color: #8A8A98">Форматы работы</a></li>
+</ul>
+</nav>
+<div style="flex: 1 1 140px">
+<p style="margin: 0 0 18px; font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #E91E55">Услуги</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: #8A8A98">
+<li>Стратегия и оффер</li>
+<li>Реклама и трафик</li>
+<li>Посадочные и прогрев</li>
+<li>ИИ в продажах</li>
+<li>CRM и аналитика</li>
+<li>Команда под ключ</li>
+</ul>
+</div>
+<div style="flex: 1 1 200px">
+<p style="margin: 0 0 18px; font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #E91E55">Контакты</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: #8A8A98">
+<li><a href="https://t.me/serjobirix" style="text-decoration: none; color: #FFFFFF; font-weight: 600">Telegram: @serjobirix</a></li>
+<li>obirix.com</li>
+<li>Ответим в течение рабочего дня</li>
+</ul>
+</div>
+</div>
+<div style="border-top: 1px solid #1F1F2A">
+<div style="max-width: 1200px; margin: 0 auto; padding: 22px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: #8A8A98">
+<p style="margin: 0">© 2026 Obirix</p>
+<p style="margin: 0; letter-spacing: 1px; text-transform: uppercase">Made with focus, not noise.</p>
+</div>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
